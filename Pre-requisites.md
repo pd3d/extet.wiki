@@ -33,6 +33,16 @@ Install the **python libraries** associated with the **EXTET Toolset**
    ```
    > **NOTE**: Any additional libraries missing will result in a standard python **Import Error: No module named <x>**
 
+## Tetgen Requirements
+A compiled build of tetgen must be accessible from the command line for these nodes to work. If you already have a build of tetgen accessible to the command line then no further setup is needed, simply create the folder structure: `extet\tetgen1.5.1\build\Debug\`. 
+Otherwise, see the instructions below to install the pre-compiled binary of tetgen included in this repository. 
+
+> **NOTE:** This project was built using tetgen 1.5.1 and compatibility with other versions of tetgen is not guaranteed.
+
+1. Download the Repository to your computer, and open the folder.
+2. Copy the `extet` folder to your Houdini Path\OTLS folder
+> This usually looks something like `C:\Users\<user>\Documents\HoudiniX.X\otls` where HoudiniX.X is your Houdini version. 
+
 ## References
 1.  [Bootstrap pip installation](https://pip.pypa.io/en/stable/installing/)
 2. [pexpect](https://pexpect.readthedocs.io/en/stable/)
