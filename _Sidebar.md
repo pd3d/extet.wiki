@@ -1,5 +1,5 @@
 ## [ExTet External Tetrahedralization](https://github.com/pd3d/extet/wiki)
 * [Introduction](https://github.com/pd3d/extet/wiki)
-* Installation
+* [Installation](https://github.com/pd3d/extet/wiki/Installation)
 * Documentation
 * Case Studies
