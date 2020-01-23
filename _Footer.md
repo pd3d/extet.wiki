@@ -1,1 +1,1 @@
-_All work is subject to MIT Licensing and created by [PD3D Lab](https://pd3d.eecs.ucf.edu/)_
+_Find out more by contacting [PD3D Lab](https://pd3d.eecs.ucf.edu/)_
