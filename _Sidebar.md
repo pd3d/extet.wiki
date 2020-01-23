@@ -5,4 +5,5 @@
    * [Base EXTET Node](https://github.com/pd3d/extet/wiki/Base-EXTET-Nodes)
 * Documentation
    * [External Tetrahedralization](https://github.com/pd3d/extet/wiki/External-Tetrahedralization)
+   * [Extet Prep](https://github.com/pd3d/extet/wiki/Extet-Prep)
 * Case Studies
