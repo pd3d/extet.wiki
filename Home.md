@@ -1,4 +1,4 @@
-# EXTET
+# EXTET - External Tetrahedralization
 
 This repository is dedicated to linking [Side FX Houdini](https://www.sidefx.com/) with [TetGen](http://wias-berlin.de/software/index.jsp?id=TetGen&lang=1)
 
