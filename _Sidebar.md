@@ -6,4 +6,5 @@
 * Documentation
    * [External Tetrahedralization](https://github.com/pd3d/extet/wiki/External-Tetrahedralization)
    * [Extet Prep](https://github.com/pd3d/extet/wiki/Extet-Prep)
+   * [Adapting extet for other meshers](https://github.com/pd3d/extet/wiki/Adapting-Extet-To-Alternative-Tet-Meshers)
 * Case Studies
