@@ -4,4 +4,5 @@
    * [Pre-requisites](https://github.com/pd3d/extet/wiki/Pre-requisites)
    * [Base EXTET Node](https://github.com/pd3d/extet/wiki/Base-EXTET-Nodes)
 * Documentation
+   * [External Tetrahedralization](https://github.com/pd3d/extet/wiki/External-Tetrahedralization)
 * Case Studies
