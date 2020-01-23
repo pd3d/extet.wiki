@@ -2,6 +2,6 @@
 * [Introduction](https://github.com/pd3d/extet/wiki)
 * [Installation](https://github.com/pd3d/extet/wiki/Installation)
    * [Pre-requisites](https://github.com/pd3d/extet/wiki/Pre-requisites)
-   * Base EXTET Node
+   * [Base EXTET Node](https://github.com/pd3d/extet/wiki/Base-EXTET-Nodes)
 * Documentation
 * Case Studies
