@@ -24,4 +24,8 @@ Finally, the asset will calculate a couple of tet attributes outline below.
 |Parameter|Description|
 |---:|:---|
 |TetGen Switches|The switches to be passed to the command when it is run|
+|Enable Houdini Remeshing|This switch enables or disables remeshing the input geometry using a houdini node that will convert the document to tris|
 |Reference|A link to the documentation on tetgen switches|
+
+### Remeshing Parameters
+When the Enable Houdini Remeshing box is ticked, a section of parameters will appear called "Remeshing" these parameters are an exact copy of the parameters on the Houdini remesh node, and full documentation for this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/remesh.html)
