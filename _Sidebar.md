@@ -3,6 +3,7 @@
 * [Installation](https://github.com/pd3d/extet/wiki/Installation)
    * [Pre-requisites](https://github.com/pd3d/extet/wiki/Pre-requisites)
    * [Base EXTET Node](https://github.com/pd3d/extet/wiki/Base-EXTET-Nodes)
+   * [Adding Live Console Output to Teten]()
 * Documentation
    * [External Tetrahedralization](https://github.com/pd3d/extet/wiki/External-Tetrahedralization)
    * [Extet Prep](https://github.com/pd3d/extet/wiki/Extet-Prep)
