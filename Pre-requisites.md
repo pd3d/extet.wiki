@@ -26,7 +26,7 @@ Install the **python libraries** associated with the **EXTET Toolset**
    ```
    > **NOTE:** Some Windows systems may have "curl" pre-installed, others may not.
 
-   > **IF** the terminal responds with; `'cur; is not recognized as an internal or external command, operable program or or batch    > file.` **AND** pip does not run properly, please follow the instructions [here](https://stackoverflow.com/questions/28736666/curl-not-recognized-as-an-internal-or-external-command-operable-program-or-batc) 
+   > **IF** the terminal responds with; `'curl is not recognized as an internal or external command, operable program or or batch    > file.` **AND** pip does not run properly, please follow the instructions [here](https://stackoverflow.com/questions/28736666/curl-not-recognized-as-an-internal-or-external-command-operable-program-or-batc) 
 4. Install the following libraries:
    ```
    python -m pip install -U pexpect
@@ -38,6 +38,7 @@ A compiled build of tetgen must be accessible from the command line for these no
 Otherwise, see the instructions below to install the pre-compiled binary of tetgen included in this repository. 
 
 > **NOTE:** This project was built using tetgen 1.5.1 and compatibility with other versions of tetgen is not guaranteed.
+> **NOTE:** In order to get real time console output from tetgem, you must use the packaged build of tetgen, we have made slight modifications that allow us to read the output as it is created.
 
 1. Download the Repository to your computer, and open the folder.
 2. Copy the `extet` folder to your Houdini Path\OTLS folder
