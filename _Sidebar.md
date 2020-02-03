@@ -7,5 +7,6 @@
 * Documentation
    * [External Tetrahedralization](https://github.com/pd3d/extet/wiki/External-Tetrahedralization)
    * [Extet Prep](https://github.com/pd3d/extet/wiki/Extet-Prep)
+   * [Houdini Process](https://github.com/pd3d/extet/wiki/The-Houdini-Process)
    * [Adapting extet for other meshers](https://github.com/pd3d/extet/wiki/Adapting-Extet-To-Alternative-Tet-Meshers)
 * Case Studies
